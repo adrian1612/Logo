@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 1500 700">
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#079de8"/><stop offset="1" stop-color="#082d68"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7900"/><stop offset="1" stop-color="#ffc400"/></linearGradient>
+</defs>
+<rect width="1500" height="700" fill="#fff"/>
+<g transform="translate(45 95)">
+ <ellipse cx="235" cy="95" rx="150" ry="48" fill="url(#blue)"/>
+ <path d="M85 95v195c0 28 67 51 150 51s150-23 150-51V95c0 27-67 49-150 49S85 122 85 95Z" fill="url(#blue)"/>
+ <path d="M85 178c0 27 67 49 150 49s150-22 150-49M85 258c0 27 67 49 150 49s150-22 150-49" fill="none" stroke="#fff" stroke-width="12"/>
+ <path d="M24 294C-28 385 15 430 111 408c121-27 325-170 375-276 28-59-6-90-76-79 103-35 173 13 132 92-66 128-291 298-445 322C-35 568-64 423 24 294Z" fill="url(#orange)"/>
+ <g transform="translate(250 270) rotate(-4)">
+  <rect x="0" y="0" width="230" height="160" rx="28" fill="url(#blue)" stroke="#fff" stroke-width="8"/>
+  <path d="m75 48-38 32 38 32m80-64 38 32-38 32m-22-76-26 88" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="560" y="310" font-size="176" font-weight="800" letter-spacing="-7" fill="#082d68">AJDB</text>
+ <text x="965" y="310" font-size="176" font-weight="800" letter-spacing="-7" fill="#ff7900">LIB</text>
+ <text x="585" y="420" font-size="82" font-weight="700" letter-spacing="24" fill="#606975">— CORE —</text>
+ <text x="590" y="500" font-size="45" font-style="italic" fill="#082d68">SQL-First Micro-ORM for .NET</text>
+</g>
+</svg>
